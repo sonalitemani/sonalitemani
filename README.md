@@ -16,9 +16,22 @@ PHP · Laravel · React.js · TypeScript · Node.js · REST APIs · Payment Inte
 
 # 🚀 About Me
 
-I'm a Full Stack Developer with 6+ years of experience building production web platforms and backends for mobile apps.
+I'm a Full Stack Developer based in Dubai with 6+ years of experience building production web platforms and the backends that power mobile apps.
 
-I work across the stack: Laravel and Node.js APIs, React and TypeScript dashboards, MySQL and MongoDB data, and deployments on AWS EC2 and Linux.
+Most of my work is on the backend: designing RESTful APIs in Laravel and Node.js/Express, modelling data in MySQL and MongoDB, and securing them with token authentication, role-based access control and middleware. On the frontend, I build React and TypeScript apps with Redux, from customer-facing portals to role-based admin dashboards.
+
+I've shipped products across very different domains, including a certification portal, a platform with separate Admin, Agency and Agent dashboards, a community listings app with real-time chat, and an e-scooter and e-bike rental platform that sends live commands to vehicles over MQTT.
+
+### What I do
+
+- Build scalable REST APIs and backends with Laravel and Node.js
+- Build React and TypeScript frontends and role-based dashboards
+- Integrate payment gateways: Stripe, Stripe Connect, HyperPay, Tap Payments and in-app purchases
+- Add messaging and notifications: Twilio, Unifonic, Firebase, OneSignal, SendGrid and WhatsApp
+- Build real-time features such as chat and IoT vehicle commands
+- Deploy and maintain applications on AWS EC2 and Linux servers
+
+I enjoy taking a product from idea to production: designing the API, building the interface, wiring up payments and notifications, and keeping it running smoothly for real users.
 
 ---
 
