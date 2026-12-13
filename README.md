@@ -35,6 +35,27 @@ I enjoy taking a product from idea to production: designing the API, building th
 
 ---
 
+# 💼 Experience
+
+### Full Stack Developer (MERN & Laravel) · Freelance
+*Sep 2025 – Present · Dubai, UAE · Remote*
+
+Freelance full-stack work for clients, owning delivery from requirements to production as the sole developer.
+
+### Full Stack Engineer · Pairroxz Technologies
+*Jan 2020 – Aug 2025 · Jaipur, India*
+
+Built web platforms, mobile app backends and admin dashboards for 10+ production products across mentorship, rental, telehealth, events and e-learning.
+
+- Built RESTful APIs with Laravel and MySQL powering web, iOS and Android apps
+- Integrated 5+ payment providers, including Stripe Connect for host payouts
+- Designed database schemas for profiles, bookings, listings and scheduling
+- Deployed on AWS EC2 and Azure VMs (Linux)
+
+**Products:** Wayz, FAME.Live, Host Management Pro, Follow My Lead, LEWHDK, SeekMed, 528Prep, Storygeny, Parkscape
+
+---
+
 # 🛠 Tech Stack
 
 ### Backend
@@ -68,7 +89,9 @@ I enjoy taking a product from idea to production: designing the API, building th
 
 ## 🏅 [Mass Certification](https://portal.masscertification.com)
 
-Built the React frontend and the Laravel backend, and deployed and maintain it on AWS EC2.
+A live certification portal for a Dubai-based company offering certification, calibration, training, inspection and testing services, including ISO 9001, ISO 14001, ISO 27001 and HACCP, to help organizations meet industry standards.
+
+**My role:** Freelance, as the sole developer. Built React.js frontend features and Laravel backend functionality, and independently deploy and maintain the platform on AWS EC2 (Linux).
 
 **Tech Stack:** React • Laravel • MySQL • AWS EC2
 
@@ -76,7 +99,9 @@ Built the React frontend and the Laravel backend, and deployed and maintain it o
 
 ## ⭐ [FAME.Live](https://famelive.eu/)
 
-Built role-based Admin, Agency and Agent dashboards.
+An AI assistant for live content creators, with a partnership program for agencies that manage creators.
+
+**My role:** Delivered role-based Admin, Agency and Agent dashboards in React.js and TypeScript, using Hooks, Redux, Context API and React Router.
 
 **Tech Stack:** React • TypeScript • Redux • Laravel
 
@@ -84,7 +109,9 @@ Built role-based Admin, Agency and Agent dashboards.
 
 ## 🏘️ [Barrio 360](https://play.google.com/store/apps/details?id=com.barrio_360_mobile_app)
 
-Built the backend for listings and real-time chat.
+A social networking and marketplace app with buy-and-sell listings and real-time user-to-user chat.
+
+**My role:** Developed the backend functionality in Node.js and MongoDB for listings and real-time chat.
 
 **Tech Stack:** Node.js • Express • MongoDB
 
@@ -92,15 +119,37 @@ Built the backend for listings and real-time chat.
 
 ## 🛴 Wayz (Saudi Arabia)
 
-Built the Laravel backend for an e-scooter and e-bike rental app, including real-time vehicle commands over MQTT.
+An e-scooter and e-bike rental platform in Saudi Arabia.
+
+**My role:** Built the Laravel backend, including real-time MQTT commands sent to connected vehicles.
 
 **Tech Stack:** Laravel • MQTT
 
 ---
 
-## 🧩 More Laravel Backends
+## 🌳 [Parkscape](https://parkscape.app)
 
-[Parkscape](https://parkscape.app) · [528Prep](https://528prep.com) · [Storygeny](https://storygeny.com)
+A mobile app for finding parks, playgrounds and outdoor spaces nearby, with a map, featured parks and saved places.
+
+**My role:** Built the Laravel backend.
+
+**Tech Stack:** PHP • Laravel • MySQL
+
+---
+
+## 🩺 [528Prep](https://528prep.com)
+
+An MCAT CARS prep platform for medical school applicants, with expert video explanations, practice passages, skill drills, an AI tutor, analytics and a study calendar.
+
+**My role:** Built the Laravel backend.
+
+**Tech Stack:** PHP • Laravel • MySQL
+
+---
+
+## 📖 [Storygeny](https://storygeny.com)
+
+**My role:** Built the Laravel backend.
 
 **Tech Stack:** PHP • Laravel • MySQL
 
