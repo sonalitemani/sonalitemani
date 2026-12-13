@@ -16,7 +16,9 @@ Based in Dubai, UAE.
 
 ## Integrations I've shipped
 **Payments:** Stripe, Stripe Connect, HyperPay, Tap Payments, in-app purchases
+
 **Messaging:** Twilio, Unifonic, Firebase, OneSignal, SendGrid, WhatsApp
+
 **Security:** token authentication, role-based access control (RBAC), middleware
 
 ## Contact
